@@ -77,7 +77,7 @@
 
 ## Защита 09.12
 
-Презентация: [presentation/Opora_defense_2026-12-09.pdf](presentation/Opora_defense_2026-12-09.pdf) — 10 основных слайдов и запасные. Прототип: https://opora-demo-production.up.railway.app
+Презентация: [presentation/Opora_defense_2026-12-09.pdf](presentation/Opora_defense_2026-12-09.pdf), 10 слайдов. Прототип: https://opora-demo-production.up.railway.app
 
 | Часть | Кто | Минут |
 |---|---|---|
